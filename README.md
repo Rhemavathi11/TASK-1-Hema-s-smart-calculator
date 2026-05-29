@@ -29,4 +29,5 @@ python calculator.py
 
 ## Author
 
-Hemavathi
+Hemavathi R
+Computer science and Engineering
